@@ -1,0 +1,64 @@
+************************************* Invoked: Sat Dec 20 21:04:47 2025
+[0] Arguments: D:\edge\canmv-ide-windows-4.0.9.exe
+[8] Operations sanity check succeeded.
+[20] Using metadata cache from "C:/Users/Jiao/AppData/Local/cache\\qt-installer-framework\\03af7efd-a179-33da-bf57-d6fc2df4b36f"
+[20] Found 0 cached items.
+[20] Language: zh-Hans-CN
+[209] Loaded control script ":/metadata/installer-config/controlscript_qs.qs"
+[209] Using control script: ":/metadata/installer-config/controlscript_qs.qs"
+[14550] 正在获取最新更新信息……
+[14566] 正在加载组件脚本……
+[76939] Critical: TypeError: Value is undefined and could not be converted to an object 
+This may be solved by restarting the application after clearing the cache from: "C:/Users/Jiao/AppData/Local/cache\qt-installer-framework\03af7efd-a179-33da-bf57-d6fc2df4b36f"
+[93248] 无依赖项的所选组件：
+io.openmv.openmvide 
+io.openmv.openmvide.application
+[93250] Installation space required: "792.46 MB" Temporary space required: "256.00 MB" Local repository size: "0.00 字节"
+[93253] Cache is on a different volume than the installation directory. Cache volume mount point: "C:\\" Free space available: "188.51 GB" Install volume mount point: "E:\\" Free space available: "79.74 GB"
+[95479] backup  operation: Mkdir
+[95479] 	- arguments: E:/1_Mechatronics/期末项目/IDE
+[95479] Done
+[95479] perform  operation: Mkdir
+[95479] 	- arguments: E:/1_Mechatronics/期末项目/IDE
+[95479] Done
+[95480] 正在准备安装…
+[95480] Install size: 2 components
+[95501] 正在准备解压组件......
+[95502] backup io.openmv.openmvide.application concurrent operation: Extract
+[95502] 	- arguments: installer://io.openmv.openmvide.application/4.0.9canmv-ide-windows-4.0.9-installer-archive.7z, E:/1_Mechatronics/期末项目/IDE
+[95502] Started
+[95537] 正在解压组件......
+[95538] perform io.openmv.openmvide.application concurrent operation: Extract
+[95538] 	- arguments: installer://io.openmv.openmvide.application/4.0.9canmv-ide-windows-4.0.9-installer-archive.7z, E:/1_Mechatronics/期末项目/IDE
+[95538] Started
+[111690] 正在安装组件 OpenMV IDE Application
+[111692] backup io.openmv.openmvide.application operation: CreateShortcut
+[111692] 	- arguments: E:\1_Mechatronics\期末项目\IDE\bin\canmvide.exe, C:\Users\Jiao\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\CanMV IDE K230/CanMV IDE K230.lnk, workingDirectory=C:/Users/Jiao
+[111692] Done
+[111693] perform io.openmv.openmvide.application operation: CreateShortcut
+[111693] 	- arguments: E:\1_Mechatronics\期末项目\IDE\bin\canmvide.exe, C:\Users\Jiao\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\CanMV IDE K230/CanMV IDE K230.lnk
+[111860] Done
+[111860] backup io.openmv.openmvide.application operation: CreateShortcut
+[111860] 	- arguments: E:\1_Mechatronics\期末项目\IDE\bin\canmvide.exe, C:\Users\Jiao\Desktop/CanMV IDE K230.lnk, workingDirectory=C:/Users/Jiao
+[111860] Done
+[111860] perform io.openmv.openmvide.application operation: CreateShortcut
+[111860] 	- arguments: E:\1_Mechatronics\期末项目\IDE\bin\canmvide.exe, C:\Users\Jiao\Desktop/CanMV IDE K230.lnk
+[112041] Done
+[112041] backup io.openmv.openmvide.application operation: CreateShortcut
+[112041] 	- arguments: E:/1_Mechatronics/期末项目/IDE/CanMVIDEUninst.exe, C:\Users\Jiao\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\CanMV IDE K230/Uninstall.lnk, workingDirectory=C:/Users/Jiao
+[112042] Done
+[112042] perform io.openmv.openmvide.application operation: CreateShortcut
+[112042] 	- arguments: E:/1_Mechatronics/期末项目/IDE/CanMVIDEUninst.exe, C:\Users\Jiao\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\CanMV IDE K230/Uninstall.lnk
+[112165] Done
+[112166] backup io.openmv.openmvide.application operation: License
+[112166] 	- arguments:
+[112166] Done
+[112166] perform io.openmv.openmvide.application operation: License
+[112166] 	- arguments:
+[112167] Done
+[112174] Writing maintenance tool: "E:/1_Mechatronics/期末项目/IDE/CanMVIDEUninst.exe.new"
+[112175] 编写维护工具。
+[112256] Wrote permissions for maintenance tool.
+[112489] Maintenance tool hard restart: false.
+[112492] 安装已完成!
+[116483] run application as detached process: "E:\\1_Mechatronics\\期末项目\\IDE\\bin\\canmvide.exe" QList() "C:/Users/Jiao"
